@@ -184,7 +184,6 @@ em {
   width: 46px;
   height: 46px;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 .brand-name {
@@ -324,7 +323,6 @@ em {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 /* ==========================================================================
@@ -641,7 +639,6 @@ em {
   width: 64px;
   height: 64px;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 .footer-title {
@@ -672,15 +669,53 @@ em {
 }
 
 /* ==========================================================================
+   Plaquette officielle
+   ========================================================================== */
+.section-plaquette {
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-soft);
+}
+
+.plaquette-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.plaquette-card {
+  margin: 0;
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.plaquette-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.plaquette-card figcaption {
+  margin-top: 0.85rem;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
    Scroll Reveal
    ========================================================================== */
-.reveal {
+.js-reveal .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 0.65s ease, transform 0.65s ease;
 }
 
-.reveal.is-visible {
+.js-reveal .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -737,6 +772,7 @@ em {
   }
 
   .results-grid,
+  .plaquette-grid,
   .form-row {
     grid-template-columns: 1fr;
   }

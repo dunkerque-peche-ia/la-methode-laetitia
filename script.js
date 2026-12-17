@@ -20,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Scroll reveal animation
   const revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-reveal");
     const observer = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
