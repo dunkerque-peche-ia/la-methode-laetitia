@@ -311,7 +311,7 @@ em {
   width: min(440px, 85vw);
   aspect-ratio: 1 / 1;
   border-radius: 50%;
-  background: radial-gradient(circle, #ffffff 55%, rgba(243, 237, 226, 0.6) 100%);
+  background: var(--bg-ivory);
   box-shadow: 0 24px 60px rgba(133, 100, 31, 0.14);
   padding: 1.25rem;
   display: flex;
@@ -668,11 +668,19 @@ em {
   color: var(--ink-muted);
 }
 
+.footer-credit {
+  margin: 1rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+  letter-spacing: 0.03em;
+}
+
 /* ==========================================================================
    Plaquette officielle
    ========================================================================== */
 .section-plaquette {
-  background: var(--bg-white);
+  background: var(--bg-ivory);
   border-top: 1px solid var(--border-soft);
 }
 
